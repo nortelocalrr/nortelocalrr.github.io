@@ -23,6 +23,7 @@
   "name": "Norte Local — Presença Digital",
   "description": "Presença digital para empresas locais de Roraima: perfil do Google otimizado, página com botão de WhatsApp, WhatsApp organizado, avaliações e relatório mensal.",
   "slogan": "Transformamos buscas no Google em pedidos no WhatsApp",
+  "telephone": "+55 95 99158-7888",
   "priceRange": "R$ 149,90/mês",
   "currenciesAccepted": "BRL",
   "areaServed": { "@type": "State", "name": "Roraima" },
@@ -353,12 +354,9 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
 </head>
 <body>
 
-<!-- ============================================================
-     EDITAR AQUI: quando o WhatsApp comercial estiver ativo,
-     coloque o número com DDD (só dígitos) na constante
-     WHATSAPP_NUMERO no script no fim da página.
-     Ex.: "5595999999999". Os botões viram links reais sozinhos.
-     ============================================================ -->
+<!-- WhatsApp comercial da Norte Local: (95) 99158-7888.
+     Os botões [data-whatsapp] viram links wa.me na constante
+     WHATSAPP_NUMERO, no script no fim da página. -->
 
 <header>
   <div class="wrap nav">
@@ -396,7 +394,6 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
           </a>
           <a class="btn btn-ghost" href="#plano">Ver o plano — R$ 149,90/mês</a>
         </div>
-        <span class="wa-note" data-wa-note></span>
         <div class="hero-proof">
           <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Sem taxa de implantação nos primeiros pilotos</span>
           <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Relatório mensal do que aconteceu</span>
@@ -576,7 +573,6 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
             <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>Suporte assíncrono em horário comercial</li>
           </ul>
           <a class="btn btn-gold" data-whatsapp href="#diagnostico">Quero o diagnóstico gratuito</a>
-          <span class="wa-note" data-wa-note style="text-align:center"></span>
           <p class="fineprint">Custos de terceiros — domínio próprio, verba de anúncios e ferramentas pagas — são avisados antes e pagos à parte, direto na sua conta. Nada é cobrado sem você aprovar. Serviços “em breve” entram por etapas, sob consulta.</p>
         </div>
       </div>
@@ -713,7 +709,6 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
         </div>
         <div class="rev-cta">
           <a class="btn btn-gold" data-whatsapp href="#diagnostico">Quero esse sistema na minha empresa</a>
-          <span class="wa-note" data-wa-note></span>
         </div>
       </div>
     </div>
@@ -760,7 +755,6 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
           <button class="btn btn-outline" id="diagCopy" type="button">Copiar mensagem</button>
           <span class="copied" id="copiedMsg" role="status">Mensagem copiada ✓</span>
         </div>
-        <span class="wa-note" data-wa-note></span>
       </div>
     </div>
   </section>
@@ -823,14 +817,13 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
         <a class="btn btn-gold" data-whatsapp href="#diagnostico">Pedir diagnóstico gratuito</a>
         <a class="btn btn-ghost" href="#plano">Rever o plano</a>
       </div>
-      <span class="wa-note" data-wa-note style="color:#ffd98a;opacity:1"></span>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap foot">
-    <div><b>Norte Local</b> — Presença Digital<br>Rorainópolis/RR · Atendimento em toda Roraima<br>Seg a sex, 8h às 18h · Sáb, 8h às 12h</div>
+    <div><b>Norte Local</b> — Presença Digital<br>Rorainópolis/RR · Atendimento em toda Roraima<br>WhatsApp: <a href="https://wa.me/5595991587888?text=Ol%C3%A1%2C%20Norte%20Local!%20Quero%20o%20diagn%C3%B3stico%20gratuito%20da%20minha%20empresa." target="_blank" rel="noopener" style="color:#fff;font-weight:800;text-decoration:none">(95) 99158-7888</a><br>Seg a sex, 8h às 18h · Sáb, 8h às 12h</div>
     <nav aria-label="Links do rodapé">
       <a href="#servicos">Serviços</a>
       <a href="#plano">Plano</a>
@@ -843,14 +836,10 @@ footer{background:var(--navy);color:#a9c0cf;padding:38px 0 calc(38px + max(env(s
 </footer>
 
 <script>
-/* ============================================================
-   EDITAR AQUI — WhatsApp comercial da Norte Local
-   Quando o número estiver ativo, coloque aqui com DDI+DDD,
-   só dígitos. Exemplo: "5595999999999"
-   Enquanto estiver vazio, os botões ficam marcados como
-   "número em configuração" e levam ao formulário de diagnóstico.
-   ============================================================ */
-var WHATSAPP_NUMERO = "";
+/* WhatsApp Business da Norte Local: (95) 99158-7888 (DDI+DDD, só dígitos).
+   Todos os botões [data-whatsapp] viram links wa.me com a mensagem
+   de diagnóstico pré-preenchida. */
+var WHATSAPP_NUMERO = "5595991587888";
 
 /* ============================================================
    EDITAR AQUI — Avaliações no Google
@@ -922,10 +911,6 @@ function atualizarBotoesWhatsApp(){
       b.innerHTML = b.dataset.original + ' <span aria-hidden="true">✎</span>';
       b.title = "Espaço editável: inserir o número do WhatsApp comercial";
     }
-  });
-  document.querySelectorAll("[data-wa-note]").forEach(function(n){
-    n.textContent = WHATSAPP_NUMERO ? "" :
-      "✎ WhatsApp comercial em configuração — o número entra aqui assim que for ativado. Enquanto isso, monte seu pedido no formulário de diagnóstico abaixo.";
   });
 }
 
