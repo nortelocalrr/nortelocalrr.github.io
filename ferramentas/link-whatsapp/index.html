@@ -1,0 +1,11 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerador de link de WhatsApp grátis | Norte Local</title><meta name="description" content="Crie grátis o link wa.me da sua empresa com mensagem pronta para colocar no Google, Instagram e site.">
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#071a2e;color:#eef6f7}main{max-width:680px;margin:0 auto;padding:28px 18px}h1{font-size:clamp(28px,7vw,42px);line-height:1.1}label{display:block;margin:16px 0 6px;font-weight:700}input,textarea{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #16405f;background:#0b2740;color:#fff;font-size:16px}button,a.cta{display:block;width:100%;box-sizing:border-box;text-align:center;background:#1faa59;color:#fff;border:0;text-decoration:none;font-weight:800;font-size:17px;padding:15px;border-radius:13px;margin:16px 0;cursor:pointer}#out{word-break:break-all;background:#0b2740;border:1px solid #16405f;border-radius:12px;padding:14px;min-height:24px}.nota{color:#9fb8c4;line-height:1.5}a{color:#7fe3d0}</style></head>
+<body><main><h1>Gerador de link de WhatsApp</h1><p class="nota">Grátis, sem cadastro. Cole o link no perfil do Google, Instagram e site da sua empresa.</p>
+<label>WhatsApp com DDD</label><input id="tel" inputmode="tel" placeholder="(95) 99158-7888">
+<label>Mensagem pronta</label><textarea id="msg" rows="3">Olá! Quero um orçamento.</textarea>
+<button onclick="gerar()">Gerar meu link</button><div id="out">Seu link aparece aqui.</div>
+<button onclick="copiar()">Copiar link</button>
+<p class="nota">Quer a presença completa organizada? <a href="/kit-local/">Kit Local Pronto por R$ 49,90</a> ou a <a href="/">Norte Local fazendo para você por R$ 149,90/mês</a>.</p>
+<script>function gerar(){var t=document.getElementById('tel').value.replace(/\D/g,'');if(t.length<=11)t='55'+t;var m=encodeURIComponent(document.getElementById('msg').value);document.getElementById('out').textContent='https://wa.me/'+t+'?text='+m}function copiar(){navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('out').textContent)}</script>
+</main></body></html>
